@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Frutería</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/styles.css"/>
+
+  <!-- JS -->
+  <script defer src="./js/main.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Frutería</div>
+
+    <div class="search-box">
+      <input id="barra-busqueda" type="search" placeholder="Buscar..."/>
+    </div>
+
+    <nav id="nav-alumno" class="alumno"></nav>
+
+    <div class="cart-pill">
+      Carrito: <span id="cart-count">0</span> Productos
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-header">
+      <h2>Nuestras frutas</h2>
+      <div class="actions">
+        <button id="btn-orden-nombre" class="btn-outline">Ordenar A–Z</button>
+        <button id="btn-orden-precio" class="btn-outline">Precio ↑</button>
+      </div>
+    </section>
+
+    <section id="contenedor-productos" class="grid"></section>
+
+    <section class="cart-section">
+      <h3>Carrito</h3>
+
+      <div id="contenedor-carrito" class="cart-list">
+        <!-- items del carrito -->
+      </div>
+
+      <div class="cart-footer">
+        <button id="vaciar-carrito" class="btn-danger">Vaciar Carrito</button>
+        <div class="total">Total: <span id="cart-total">$0</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>Parcial Programación III – Tienda de Frutas - Tobias Adriel Suárez</small>
+  </footer>
+</body>
+</html>
